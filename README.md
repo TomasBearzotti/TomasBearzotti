@@ -9,7 +9,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0A0A0A,100:E8730C&section=header&text=Tom%C3%A1s%20Bearzotti&fontColor=FFFFFF&fontSize=48&fontAlignY=38&animation=fadeIn" alt="Tomás Bearzotti" />
 
 <a href="https://github.com/TomasBearzotti">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=E8730C&center=true&vCenter=true&width=640&height=40&lines=Analista+en+Sistemas+%26+Estudiante+de+Ingenier%C3%ADa+en+Sistemas;Desarrollador+Full-Stack;Linux+%26+Infraestructura" alt="Analista en Sistemas · Full-Stack Developer · Linux & Infraestructura" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&pause=1200&color=E8730C&center=true&vCenter=true&width=600&height=30&lines=Analista+en+Sistemas+%26+Estudiante+de+Ingenier%C3%ADa+en+Sistemas;Desarrollador+Full-Stack;Linux+%26+Infraestructura" alt="Analista en Sistemas · Full-Stack Developer · Linux & Infraestructura" />
 </a>
 
 </div>
@@ -18,61 +18,61 @@
 
 ## 👨‍💻 Sobre mí
 
+<div align="center">
+
+Analista en Sistemas e Ingeniero en formación (**UAI**), enfocado en desarrollo **Full-Stack**, **arquitectura de software** e **infraestructura**.<br/>
+Del análisis de requerimientos y UML hasta el despliegue. Busco sumarme a equipos ágiles.
+
+<img src="https://img.shields.io/badge/📍_Rosario,_Argentina-0A0A0A?style=for-the-badge" alt="Rosario" />
+<img src="https://img.shields.io/badge/🎓_Ing._en_Sistemas_·_UAI-E8730C?style=for-the-badge" alt="UAI" />
+<img src="https://img.shields.io/badge/🌐_ES_nativo_·_EN_avanzado-0A0A0A?style=for-the-badge" alt="Idiomas" />
+
+</div>
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="50%" align="center" valign="top">
 
-Analista en Sistemas e Ingeniero en formación en la **UAI** (Rosario, Argentina). Desarrollo web **Full-Stack** con foco en **arquitectura de software** y **gestión de infraestructura**: del análisis de requerimientos y UML hasta el despliegue.
+**Lenguajes**
 
-Busco sumarme a equipos ágiles para aportar valor tanto en código como en infraestructura.
+<img src="https://skillicons.dev/icons?i=ts,js,cs,py&theme=dark" height="44" alt="Lenguajes" /><br/>
+<sub>TypeScript · JavaScript · C# · Python · SQL</sub>
 
 </td>
-<td width="45%" valign="top">
+<td width="50%" align="center" valign="top">
 
-```json
-{
-  "nombre": "Tomás Bearzotti",
-  "rol": "Full-Stack Developer",
-  "estudios": "Ing. en Sistemas @ UAI",
-  "ubicacion": "Rosario, AR 🇦🇷",
-  "foco": ["Arquitectura", "Infraestructura"],
-  "idiomas": ["ES", "EN (avanzado)"]
-}
-```
+**Frontend & Backend**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,tailwind&theme=dark" height="44" alt="Frontend & Backend" /><br/>
+<sub>Node.js · Express · React · Next.js · Tailwind · REST APIs</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+**Bases de datos**
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" height="44" alt="Bases de datos" /><br/>
+<sub>SQL Server · MySQL · MongoDB</sub>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+**Infra & Herramientas**
+
+<img src="https://skillicons.dev/icons?i=docker,linux,git,github,vscode&theme=dark" height="44" alt="Infra & Herramientas" /><br/>
+<sub>Docker · Linux · Git · GitHub · VS Code</sub>
 
 </td>
 </tr>
 </table>
 
-## 🛠️ Tech Stack
-
-**Lenguajes**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,cs,py&theme=dark" alt="TypeScript, JavaScript, C#, Python" />
-  <img src="https://img.shields.io/badge/SQL-E8730C?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-</p>
-
-**Frontend & Backend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,tailwind&theme=dark" alt="Node.js, Express, React, Next.js, Tailwind CSS" />
-  <img src="https://img.shields.io/badge/RESTful_APIs-E8730C?style=for-the-badge" alt="RESTful APIs" />
-</p>
-
-**Bases de datos**
-
-<p>
-  <img src="https://img.shields.io/badge/SQL_Server-0A0A0A?style=for-the-badge&logo=microsoftsqlserver&logoColor=E8730C" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/MySQL-0A0A0A?style=for-the-badge&logo=mysql&logoColor=E8730C" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-0A0A0A?style=for-the-badge&logo=mongodb&logoColor=E8730C" alt="MongoDB" />
-</p>
-
-**Infraestructura & Herramientas**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,github,vscode&theme=dark" alt="Docker, Linux, Git, GitHub, VS Code" />
-</p>
+</div>
 
 ## 🚀 Proyectos Destacados
 
@@ -139,9 +139,9 @@ Juego web que genera claves privadas Bitcoin y las compara con billeteras asocia
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TomasBearzotti/TomasBearzotti/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TomasBearzotti/TomasBearzotti/output/snake.svg" />
-    <img alt="Snake comiendo el gráfico de contribuciones" src="https://raw.githubusercontent.com/TomasBearzotti/TomasBearzotti/output/snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TomasBearzotti/gitProfile/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TomasBearzotti/gitProfile/output/snake.svg" />
+    <img alt="Snake comiendo el gráfico de contribuciones" src="https://raw.githubusercontent.com/TomasBearzotti/gitProfile/output/snake.svg" />
   </picture>
 </div>
 
